@@ -3,9 +3,7 @@ __pycache__/
 *.pyc
 .venv/
 
-# Interviewer-only material (kept out of the candidate repo)
-Makefile
+# The answer key stays out of the candidate repo.
+answer_key.md
+answer_key.json
 interviewer/
-scripts/
-tests/
-requirements.txt
